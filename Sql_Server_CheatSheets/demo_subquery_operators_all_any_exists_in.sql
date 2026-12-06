@@ -58,6 +58,7 @@ FROM Employees AS E
 WHERE EXISTS (SELECT 1
                          FROM Customers AS C INNER JOIN Orders AS O ON C.CustomerID = O.CustomerID 
                          WHERE O.EmployeeID = E.EmployeeID AND C.Country =N'Denmark' )
+ ORDER BY EmployeeID ASC
 GO 
 
 
